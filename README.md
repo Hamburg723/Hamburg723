@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey folks, I'm Hamburg723 🙌
 
-<!--
-**Hamburg723/Hamburg723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Shipping things that work. CS student.
 
-Here are some ideas to get you started:
+> Hello ✨ Software architect | Bash | history 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `JavaScript` · `Rust & WebAssembly` · `Python & Flask` · `TypeScript & React` · `Java & Kotlin` · `Dart`
+
+### Things I'm into
+
+- performance
+- testing
+
+### Right now
+
+- 🧪 Exploring CSS
+- 📚 Learning Ruby and SQL
+- 🔨 Building a bot for personal use
